@@ -30,7 +30,19 @@ header {
 }
 
 .logo {
-    font-size: 24px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+
+.logo span {
+    font-size: 22px;
     font-weight: bold;
 }
 
@@ -114,6 +126,19 @@ footer {
     padding: 22px;
 }
 
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25D366;
+    color: white;
+    padding: 15px 22px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    z-index: 999;
+}
+
 @media (max-width: 600px) {
     header {
         justify-content: center;
@@ -134,14 +159,11 @@ footer {
 <body>
 
 <header>
-    <div class="logo" style="display:flex; align-items:center; gap:12px;">
-    <img src="urjavyapower-logo.png.png"
-         alt="Urjavya Power Logo"
-         style="width:60px; height:60px; object-fit:contain;">
-    <span style="font-size:22px; font-weight:bold;">
-        URJAVYA POWER PVT LTD
-    </span>
-</div>
+    <div class="logo">
+        <img src="urjavyapower-logo.png.png" alt="Urjavya Power Logo">
+        <span>URJAVYA POWER PVT LTD</span>
+    </div>
+
     <nav>
         <a href="#home">Home</a>
         <a href="#about">About</a>
@@ -171,7 +193,6 @@ footer {
     <h2>Our Services</h2>
 
     <div class="services">
-
         <div class="service">
             <h3>Rooftop Solar</h3>
             <p>Solar energy solutions for residential rooftops.</p>
@@ -186,7 +207,6 @@ footer {
             <h3>Off Grid Solar</h3>
             <p>Solar solutions with battery storage systems.</p>
         </div>
-
     </div>
 </section>
 
@@ -200,12 +220,10 @@ footer {
     <p>© 2026 Urjavyapower Pvt. Ltd. All Rights Reserved.</p>
 </footer>
 
-<a href="https://wa.me/917052590477?text=Hello%2C%20I%20want%20solar%20solutions"
+<a class="whatsapp"
+   href="https://wa.me/917052590477?text=Hello%2C%20I%20want%20solar%20solutions"
    target="_blank"
-   style="position:fixed; bottom:20px; right:20px;
-   background:#25D366; color:white; padding:15px 22px;
-   border-radius:30px; text-decoration:none;
-   font-weight:bold; z-index:999;">
+   rel="noopener noreferrer">
    WhatsApp पर संपर्क करें
 </a>
 
