@@ -4,126 +4,232 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Urjavyapower Pvt. Ltd. | Solar Energy</title>
+
+<title>Urjavyapower Pvt. Ltd. | Solar Energy Solutions</title>
+<meta name="description" content="Urjavyapower Pvt. Ltd. - Rooftop Solar, On Grid, Off Grid, Hybrid Solar and Solar EPC Solutions.">
 
 <style>
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    scroll-behavior: smooth;
 }
 
 body {
     font-family: Arial, sans-serif;
-    color: #222;
-    line-height: 1.6;
+    color: #26332d;
+    line-height: 1.7;
 }
 
 header {
     background: #073b2a;
-    color: white;
-    padding: 20px 8%;
+    padding: 12px 7%;
     display: flex;
     justify-content: space-between;
     align-items: center;
     flex-wrap: wrap;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
 }
 
 .logo {
     display: flex;
     align-items: center;
     gap: 12px;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
 }
 
 .logo img {
-    width: 60px;
-    height: 60px;
+    width: 58px;
+    height: 58px;
     object-fit: contain;
 }
 
-.logo span {
-    font-size: 22px;
-    font-weight: bold;
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
 }
 
 nav a {
     color: white;
     text-decoration: none;
-    margin: 10px;
+    margin: 8px 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffc928;
 }
 
 .hero {
-    background: linear-gradient(120deg, #073b2a, #16834e);
+    min-height: 520px;
+    background:
+    linear-gradient(90deg, rgba(3,45,29,.90), rgba(3,45,29,.45)),
+    url("https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1800&q=85");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 80px 9%;
     color: white;
-    text-align: center;
-    padding: 100px 20px;
+}
+
+.hero-content {
+    max-width: 700px;
 }
 
 .hero h1 {
-    font-size: 42px;
-    margin-bottom: 15px;
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 20px;
 }
 
 .hero p {
     font-size: 19px;
-    margin-bottom: 25px;
+    margin-bottom: 28px;
 }
 
 .btn {
     display: inline-block;
     background: #ffc928;
-    color: #222;
-    padding: 12px 25px;
-    border-radius: 6px;
+    color: #183322;
+    padding: 13px 25px;
+    border-radius: 5px;
     text-decoration: none;
     font-weight: bold;
+    margin: 5px;
+}
+
+.btn:hover {
+    background: #f0b900;
+}
+
+.btn-green {
+    background: #087344;
+    color: white;
 }
 
 section {
-    padding: 65px 8%;
+    padding: 75px 8%;
     text-align: center;
 }
 
-section h2 {
+.section-title {
     color: #087344;
-    font-size: 30px;
-    margin-bottom: 20px;
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+.section-intro {
+    max-width: 750px;
+    margin: 0 auto 35px;
+    color: #626d66;
+}
+
+.about {
+    background: #f5f8f5;
+}
+
+.about-content {
+    max-width: 850px;
+    margin: auto;
 }
 
 .services {
-    display: flex;
-    justify-content: center;
-    gap: 20px;
-    flex-wrap: wrap;
-    margin-top: 30px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+    margin-top: 35px;
 }
 
-.service {
-    background: #f2f8f4;
-    padding: 30px;
-    border-radius: 10px;
-    flex: 1 1 220px;
-    max-width: 320px;
+.service-card {
+    background: #f4f9f5;
+    padding: 30px 22px;
+    border-radius: 12px;
+    border: 1px solid #e0ebe2;
+    transition: .3s;
 }
 
-.service h3 {
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 22px rgba(0,0,0,.09);
+}
+
+.service-icon {
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.service-card h3 {
     color: #087344;
     margin-bottom: 12px;
 }
 
-.about {
-    background: #f5f5f5;
+.why {
+    background: #073b2a;
+    color: white;
+}
+
+.why .section-title {
+    color: #ffc928;
+}
+
+.why-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.why-item {
+    padding: 20px;
+    border: 1px solid rgba(255,255,255,.2);
+    border-radius: 10px;
+}
+
+.why-item h3 {
+    color: #ffc928;
+    margin-bottom: 10px;
 }
 
 .contact {
-    background: #eaf5ed;
+    background: #edf6ef;
+}
+
+.contact-box {
+    max-width: 750px;
+    margin: auto;
+    background: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,.06);
+}
+
+.contact-box p {
+    margin: 12px 0;
+}
+
+.contact-box a {
+    color: #087344;
+    text-decoration: none;
+    font-weight: bold;
 }
 
 footer {
-    background: #073b2a;
+    background: #052d20;
     color: white;
     text-align: center;
-    padding: 22px;
+    padding: 28px 15px;
+}
+
+footer a {
+    color: #ffc928;
+    text-decoration: none;
 }
 
 .whatsapp {
@@ -132,25 +238,49 @@ footer {
     right: 20px;
     background: #25D366;
     color: white;
-    padding: 15px 22px;
-    border-radius: 30px;
+    padding: 14px 20px;
+    border-radius: 35px;
     text-decoration: none;
     font-weight: bold;
-    z-index: 999;
+    z-index: 2000;
+    box-shadow: 0 4px 12px rgba(0,0,0,.2);
 }
 
-@media (max-width: 600px) {
+@media(max-width: 700px) {
     header {
         justify-content: center;
-        gap: 15px;
+        gap: 10px;
+    }
+
+    nav a {
+        margin: 7px;
+        font-size: 14px;
+    }
+
+    .hero {
+        min-height: 430px;
+        padding: 65px 7%;
+        text-align: center;
     }
 
     .hero h1 {
-        font-size: 30px;
+        font-size: 34px;
     }
 
-    nav {
-        text-align: center;
+    .hero p {
+        font-size: 16px;
+    }
+
+    .section-title {
+        font-size: 28px;
+    }
+
+    section {
+        padding: 55px 6%;
+    }
+
+    .contact-box {
+        padding: 24px 15px;
     }
 }
 </style>
@@ -160,8 +290,9 @@ footer {
 
 <header>
     <div class="logo">
-        <img src="urjavyapower-logo.png.png" alt="Urjavya Power Logo">
-        <span>URJAVYA POWER PVT LTD</span>
+        <img src="urjavyapower-logo.png.png"
+             alt="Urjavyapower Logo">
+        <span>URJAVYAPOWER PVT. LTD.</span>
     </div>
 
     <nav>
@@ -172,59 +303,177 @@ footer {
     </nav>
 </header>
 
+<!-- HOME -->
 <div class="hero" id="home">
-    <h1>Powering Your Future with Solar Energy</h1>
-    <p>Clean Energy | Renewable Solutions | Sustainable Future</p>
-    <a href="#contact" class="btn">Contact Us</a>
+    <div class="hero-content">
+        <h1>Power Your Future With Solar Energy</h1>
+        <p>
+            Smart Solar Solutions for Homes,
+            Businesses and Industries.
+            Clean Energy for a Greener Tomorrow.
+        </p>
+        <a href="#services" class="btn">Explore Our Services</a>
+        <a href="#contact" class="btn">Contact Us</a>
+    </div>
 </div>
 
+<!-- ABOUT -->
 <section class="about" id="about">
-    <h2>About Us</h2>
-    <p>
-        Welcome to Urjavyapower Pvt. Ltd.
-        We are focused on providing renewable
-        energy and solar power solutions.
-        Our mission is to support a cleaner
-        and greener future.
-    </p>
+    <div class="about-content">
+        <h2 class="section-title">About Our Company</h2>
+        <p>
+            Welcome to Urjavyapower Pvt. Ltd.
+            We are focused on providing renewable
+            energy and solar power solutions.
+            Our aim is to support homes, businesses
+            and industries with clean and sustainable
+            energy solutions.
+        </p>
+    </div>
 </section>
 
+<!-- SERVICES -->
 <section id="services">
-    <h2>Our Services</h2>
+    <h2 class="section-title">Our Solar Services</h2>
+    <p class="section-intro">
+        Explore our range of solar energy solutions
+        for different power requirements.
+    </p>
 
     <div class="services">
-        <div class="service">
+
+        <div class="service-card">
+            <div class="service-icon">☀️</div>
             <h3>Rooftop Solar</h3>
-            <p>Solar energy solutions for residential rooftops.</p>
+            <p>
+                Solar power solutions for residential
+                and commercial rooftops.
+            </p>
         </div>
 
-        <div class="service">
-            <h3>Solar EPC</h3>
-            <p>Solar project engineering and installation solutions.</p>
+        <div class="service-card">
+            <div class="service-icon">⚡</div>
+            <h3>On Grid Solar</h3>
+            <p>
+                Grid-connected solar power systems
+                for suitable properties.
+            </p>
         </div>
 
-        <div class="service">
+        <div class="service-card">
+            <div class="service-icon">🔋</div>
             <h3>Off Grid Solar</h3>
-            <p>Solar solutions with battery storage systems.</p>
+            <p>
+                Solar systems with battery storage
+                for independent power solutions.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">🌞</div>
+            <h3>Hybrid Solar</h3>
+            <p>
+                Solar, grid and battery-based
+                integrated power solutions.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">🏗️</div>
+            <h3>Solar EPC</h3>
+            <p>
+                Solar project engineering,
+                procurement and installation.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">🔧</div>
+            <h3>Solar Maintenance</h3>
+            <p>
+                Solar system maintenance and
+                technical support services.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="why">
+    <h2 class="section-title">Why Choose Us?</h2>
+
+    <div class="why-grid">
+        <div class="why-item">
+            <h3>Clean Energy</h3>
+            <p>Promoting renewable and sustainable energy.</p>
+        </div>
+
+        <div class="why-item">
+            <h3>Solar Solutions</h3>
+            <p>Solutions for residential and commercial needs.</p>
+        </div>
+
+        <div class="why-item">
+            <h3>Customer Focus</h3>
+            <p>Understanding customer power requirements.</p>
+        </div>
+
+        <div class="why-item">
+            <h3>Technical Support</h3>
+            <p>Support for solar energy systems.</p>
         </div>
     </div>
 </section>
 
+<!-- CONTACT -->
 <section class="contact" id="contact">
-    <h2>Contact Us</h2>
-    <p>Looking for solar energy solutions?</p>
-    <p>Connect with Urjavyapower Pvt. Ltd.</p>
+    <h2 class="section-title">Contact Us</h2>
+    <p class="section-intro">
+        Interested in solar energy solutions?
+        Get in touch with our team.
+    </p>
+
+    <div class="contact-box">
+        <h3>Urjavyapower Pvt. Ltd.</h3>
+
+        <p>
+            Email:
+            <a href="mailto:urjavyappl@outlook.com">
+                urjavyappl@outlook.com
+            </a>
+        </p>
+
+        <p>
+            WhatsApp:
+            <a href="https://wa.me/917052590477" target="_blank">
+                +91 70525 90477
+            </a>
+        </p>
+
+        <a class="btn btn-green"
+           href="https://wa.me/917052590477?text=Hello%2C%20I%20want%20to%20enquire%20about%20solar%20solutions."
+           target="_blank">
+           Send Solar Enquiry
+        </a>
+    </div>
 </section>
 
 <footer>
     <p>© 2026 Urjavyapower Pvt. Ltd. All Rights Reserved.</p>
+    <p>Powering a Cleaner and Greener Future.</p>
+    <p>
+        <a href="mailto:urjavyappl@outlook.com">
+            urjavyappl@outlook.com
+        </a>
+    </p>
 </footer>
 
 <a class="whatsapp"
    href="https://wa.me/917052590477?text=Hello%2C%20I%20want%20solar%20solutions"
    target="_blank"
    rel="noopener noreferrer">
-   WhatsApp पर संपर्क करें
+   WhatsApp Enquiry
 </a>
 
 </body>
