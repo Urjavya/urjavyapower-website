@@ -14,101 +14,423 @@
   --yellow:#ffc928;
   --light:#f4faf5;
 }
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;font-family:Arial,sans-serif;color:#173329;line-height:1.55}
-a{text-decoration:none;color:inherit}
-.container{width:min(1160px,92%);margin:auto}
 
-header{background:white;position:sticky;top:0;z-index:10;box-shadow:0 2px 12px #0001}
-.nav{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-
-/* LOGO: Only existing logo, no duplicate company name */
-.brand{display:flex;align-items:center}
-.brand img{width:190px;height:75px;object-fit:contain;display:block}
-
-nav{display:flex;gap:18px;font-size:14px;font-weight:bold}
-nav a:hover{color:var(--green)}
-.call{background:var(--green);color:white;padding:11px 17px;border-radius:25px}
-
-.hero{
- color:white;
- background:linear-gradient(90deg,#062d23dd,#062d2355),
- url('https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=2000&q=85') center/cover;
- min-height:390px;display:flex;align-items:center
+* {
+  box-sizing:border-box;
 }
-.hero-content{max-width:650px;padding:55px 0}
-.hero h1{font-size:clamp(36px,5vw,58px);line-height:1.05;margin:0 0 15px}
-.hero h1 span{color:var(--yellow)}
-.hero p{font-size:18px}
-.btn{display:inline-block;background:var(--yellow);color:#152b20;padding:12px 21px;border-radius:25px;font-weight:bold;margin:4px}
-.btn.outline{background:transparent;border:2px solid white;color:white}
 
-section{padding:55px 0}
-.section-title{text-align:center;font-size:30px;color:var(--dark);margin:0 0 10px}
-.section-sub{text-align:center;color:#63776c;margin:0 auto 30px;max-width:700px}
-
-.services{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}
-.service,.project{background:white;border:1px solid #e1ebe3;border-radius:12px;overflow:hidden;box-shadow:0 5px 18px #123a2b0d}
-.service img{width:100%;height:155px;object-fit:cover}
-.service h3{text-align:center;font-size:17px;margin:12px 8px 16px}
-
-.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}
-.about-grid img{width:100%;height:330px;object-fit:cover;border-radius:16px}
-.about-grid h2{color:var(--dark);font-size:30px}
-.checklist li{margin:8px 0}
-
-.gallery{background:var(--light)}
-.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.project img{width:100%;height:220px;object-fit:cover}
-.project p{margin:0;padding:12px;font-weight:bold}
-.notice{text-align:center;font-size:13px;color:#63776c}
-
-.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.why{background:#f0f8f1;padding:22px;border-radius:12px;text-align:center}
-.why b{display:block;color:var(--dark);margin-bottom:6px}
-
-.enquiry{background:#eaf6ec}
-.form-wrap{max-width:760px;margin:auto;background:white;padding:28px;border-radius:16px}
-form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-input,select,textarea{width:100%;padding:13px;border:1px solid #ccd9cf;border-radius:7px;font:inherit}
-textarea{grid-column:1/-1;min-height:100px}
-form button{grid-column:1/-1;background:var(--green);color:white;padding:14px;border-radius:7px;font-weight:bold;cursor:pointer;border:0}
-.form-note{font-size:13px;color:#63776c}
-
-.contact{background:var(--dark);color:white}
-.contact h2{color:var(--yellow)}
-.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
-.mapbox{background:white;border-radius:12px;overflow:hidden}
-.mapbox iframe{width:100%;height:280px;border:0}
-
-footer{background:#032c20;color:white;text-align:center;padding:20px;font-size:14px}
-.float-wa{position:fixed;right:18px;bottom:18px;background:#16a34a;color:white;padding:14px 18px;border-radius:30px;font-weight:bold;z-index:20}
-
-@media(max-width:850px){
- .nav{flex-wrap:wrap;padding:12px 0}
- .brand img{width:160px;height:65px}
- nav{order:3;width:100%;overflow:auto;padding:8px 0}
- .services{grid-template-columns:repeat(2,1fr)}
- .projects{grid-template-columns:repeat(2,1fr)}
- .why-grid{grid-template-columns:repeat(2,1fr)}
+html {
+  scroll-behavior:smooth;
 }
-@media(max-width:600px){
- .about-grid,.contact-grid{grid-template-columns:1fr}
- .projects{grid-template-columns:1fr 1fr}
- .project img{height:150px}
- form{grid-template-columns:1fr}
- textarea,form button{grid-column:auto}
- .nav{justify-content:center}
- .brand img{width:150px;height:60px}
- nav{justify-content:flex-start}
- .call{margin-bottom:5px}
+
+body {
+  margin:0;
+  font-family:Arial,sans-serif;
+  color:#173329;
+  line-height:1.55;
+}
+
+a {
+  text-decoration:none;
+  color:inherit;
+}
+
+.container {
+  width:min(1160px,92%);
+  margin:auto;
+}
+
+/* HEADER */
+header {
+  background:white;
+  position:sticky;
+  top:0;
+  z-index:10;
+  box-shadow:0 2px 12px #0001;
+}
+
+.nav {
+  min-height:82px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+}
+
+/* LOGO ONLY - NO EXTRA COMPANY NAME */
+.brand {
+  display:flex;
+  align-items:center;
+  flex-shrink:0;
+}
+
+.brand img {
+  width:190px;
+  height:75px;
+  object-fit:contain;
+  display:block;
+}
+
+nav {
+  display:flex;
+  gap:18px;
+  font-size:14px;
+  font-weight:bold;
+}
+
+nav a:hover {
+  color:var(--green);
+}
+
+.call {
+  background:var(--green);
+  color:white;
+  padding:11px 17px;
+  border-radius:25px;
+  white-space:nowrap;
+}
+
+/* HERO */
+.hero {
+  color:white;
+  background:
+  linear-gradient(90deg,#062d23dd,#062d2355),
+  url('https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=2000&q=85') center/cover;
+  min-height:390px;
+  display:flex;
+  align-items:center;
+}
+
+.hero-content {
+  max-width:650px;
+  padding:55px 0;
+}
+
+.hero h1 {
+  font-size:clamp(36px,5vw,58px);
+  line-height:1.05;
+  margin:0 0 15px;
+}
+
+.hero h1 span {
+  color:var(--yellow);
+}
+
+.hero p {
+  font-size:18px;
+}
+
+.btn {
+  display:inline-block;
+  background:var(--yellow);
+  color:#152b20;
+  padding:12px 21px;
+  border-radius:25px;
+  font-weight:bold;
+  margin:4px;
+}
+
+.btn.outline {
+  background:transparent;
+  border:2px solid white;
+  color:white;
+}
+
+/* GENERAL SECTIONS */
+section {
+  padding:55px 0;
+}
+
+.section-title {
+  text-align:center;
+  font-size:30px;
+  color:var(--dark);
+  margin:0 0 10px;
+}
+
+.section-sub {
+  text-align:center;
+  color:#63776c;
+  margin:0 auto 30px;
+  max-width:700px;
+}
+
+/* SERVICES */
+.services {
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:17px;
+}
+
+.service,.project {
+  background:white;
+  border:1px solid #e1ebe3;
+  border-radius:12px;
+  overflow:hidden;
+  box-shadow:0 5px 18px #123a2b0d;
+}
+
+.service img {
+  width:100%;
+  height:155px;
+  object-fit:cover;
+}
+
+.service h3 {
+  text-align:center;
+  font-size:17px;
+  margin:12px 8px 16px;
+}
+
+/* ABOUT */
+.about-grid {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:36px;
+  align-items:center;
+}
+
+.about-grid img {
+  width:100%;
+  height:330px;
+  object-fit:cover;
+  border-radius:16px;
+}
+
+.about-grid h2 {
+  color:var(--dark);
+  font-size:30px;
+}
+
+.checklist li {
+  margin:8px 0;
+}
+
+/* PROJECT GALLERY */
+.gallery {
+  background:var(--light);
+}
+
+.projects {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:18px;
+}
+
+.project img {
+  width:100%;
+  height:220px;
+  object-fit:cover;
+}
+
+.project p {
+  margin:0;
+  padding:12px;
+  font-weight:bold;
+}
+
+.notice {
+  text-align:center;
+  font-size:13px;
+  color:#63776c;
+}
+
+/* WHY CHOOSE US */
+.why-grid {
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:16px;
+}
+
+.why {
+  background:#f0f8f1;
+  padding:22px;
+  border-radius:12px;
+  text-align:center;
+}
+
+.why b {
+  display:block;
+  color:var(--dark);
+  margin-bottom:6px;
+}
+
+/* ENQUIRY FORM */
+.enquiry {
+  background:#eaf6ec;
+}
+
+.form-wrap {
+  max-width:760px;
+  margin:auto;
+  background:white;
+  padding:28px;
+  border-radius:16px;
+}
+
+form {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:14px;
+}
+
+input,select,textarea {
+  width:100%;
+  padding:13px;
+  border:1px solid #ccd9cf;
+  border-radius:7px;
+  font:inherit;
+}
+
+textarea {
+  grid-column:1/-1;
+  min-height:100px;
+}
+
+form button {
+  grid-column:1/-1;
+  background:var(--green);
+  color:white;
+  padding:14px;
+  border-radius:7px;
+  font-weight:bold;
+  cursor:pointer;
+  border:0;
+}
+
+.form-note {
+  font-size:13px;
+  color:#63776c;
+}
+
+/* CONTACT */
+.contact {
+  background:var(--dark);
+  color:white;
+}
+
+.contact h2 {
+  color:var(--yellow);
+}
+
+.contact-grid {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:35px;
+  align-items:center;
+}
+
+.mapbox {
+  background:white;
+  border-radius:12px;
+  overflow:hidden;
+}
+
+.mapbox iframe {
+  width:100%;
+  height:280px;
+  border:0;
+}
+
+/* FOOTER */
+footer {
+  background:#032c20;
+  color:white;
+  text-align:center;
+  padding:20px;
+  font-size:14px;
+}
+
+/* FLOATING WHATSAPP */
+.float-wa {
+  position:fixed;
+  right:18px;
+  bottom:18px;
+  background:#16a34a;
+  color:white;
+  padding:14px 18px;
+  border-radius:30px;
+  font-weight:bold;
+  z-index:20;
+}
+
+/* TABLET */
+@media(max-width:850px) {
+  .nav {
+    flex-wrap:wrap;
+    padding:12px 0;
+  }
+
+  .brand img {
+    width:160px;
+    height:65px;
+  }
+
+  nav {
+    order:3;
+    width:100%;
+    overflow:auto;
+    padding:8px 0;
+  }
+
+  .services {
+    grid-template-columns:repeat(2,1fr);
+  }
+
+  .projects {
+    grid-template-columns:repeat(2,1fr);
+  }
+
+  .why-grid {
+    grid-template-columns:repeat(2,1fr);
+  }
+}
+
+/* MOBILE */
+@media(max-width:600px) {
+  .about-grid,.contact-grid {
+    grid-template-columns:1fr;
+  }
+
+  .projects {
+    grid-template-columns:1fr 1fr;
+  }
+
+  .project img {
+    height:150px;
+  }
+
+  form {
+    grid-template-columns:1fr;
+  }
+
+  textarea,form button {
+    grid-column:auto;
+  }
+
+  .nav {
+    justify-content:center;
+  }
+
+  .brand img {
+    width:150px;
+    height:60px;
+  }
+
+  nav {
+    justify-content:flex-start;
+  }
+
+  .call {
+    margin-bottom:5px;
+  }
 }
 </style>
 </head>
 
 <body>
 
+<!-- HEADER: ONLY EXISTING LOGO -->
 <header>
 <div class="container nav">
 
@@ -126,134 +448,216 @@ footer{background:#032c20;color:white;text-align:center;padding:20px;font-size:1
 </nav>
 
 <a class="call" href="tel:+917052590477">+91 70525 90477</a>
+
 </div>
 </header>
 
 <main>
 
+<!-- HOME -->
 <section class="hero" id="home">
 <div class="container hero-content">
+
 <h1>Power Your Future<br>With <span>Solar Energy</span></h1>
+
 <p>Clean Energy | Lower Electricity Bills | A Greener Planet</p>
+
 <a class="btn" href="#services">Explore Our Services</a>
 <a class="btn outline" href="#enquiry">Get a Free Enquiry</a>
+
 </div>
 </section>
 
+<!-- SERVICES -->
 <section id="services">
 <div class="container">
+
 <h2 class="section-title">Our Solar Services</h2>
-<p class="section-sub">Solar solutions for homes, businesses and industries.</p>
+
+<p class="section-sub">
+Solar solutions for homes, businesses and industries.
+</p>
 
 <div class="services">
+
 <div class="service">
 <img src="https://images.unsplash.com/photo-1605980776566-0486c3ac7617?auto=format&fit=crop&w=800&q=80" alt="On Grid Solar">
 <h3>On-Grid Solar System</h3>
 </div>
+
 <div class="service">
 <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=800&q=80" alt="Off Grid Solar">
 <h3>Off-Grid Solar System</h3>
 </div>
+
 <div class="service">
 <img src="https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=800&q=80" alt="Hybrid Solar">
 <h3>Hybrid Solar System</h3>
 </div>
+
 <div class="service">
 <img src="https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9?auto=format&fit=crop&w=800&q=80" alt="Solar EPC">
 <h3>Solar EPC</h3>
 </div>
+
 <div class="service">
 <img src="https://images.unsplash.com/photo-1592833159155-c62df1b65634?auto=format&fit=crop&w=800&q=80" alt="Residential Solar">
 <h3>Residential Solar</h3>
 </div>
+
 <div class="service">
 <img src="https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=800&q=80" alt="Commercial Solar">
 <h3>Commercial & Industrial Solar</h3>
 </div>
+
 <div class="service">
 <img src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=800&q=80" alt="Solar Maintenance">
 <h3>Solar Maintenance</h3>
 </div>
+
 <div class="service">
 <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=800&q=80" alt="Solar Consultation">
 <h3>Solar Consultation</h3>
 </div>
+
 </div>
 </div>
 </section>
 
+<!-- ABOUT US -->
 <section id="about">
 <div class="container about-grid">
+
 <div>
+
 <h2>About Urjavyapower</h2>
-<p>Urjavyapower Pvt. Ltd. is committed to providing reliable and affordable solar energy solutions for homes, businesses and industries. Our goal is to promote clean energy and a sustainable future.</p>
+
+<p>
+Urjavyapower Pvt. Ltd. is committed to providing reliable and affordable solar energy solutions for homes, businesses and industries. Our goal is to promote clean energy and a sustainable future.
+</p>
+
 <ul class="checklist">
 <li>Solar solutions for residential and commercial needs</li>
 <li>On-Grid, Off-Grid and Hybrid system options</li>
 <li>Installation and maintenance support</li>
 </ul>
+
 <a class="btn" href="#enquiry">Know More</a>
+
 </div>
+
 <img src="https://images.unsplash.com/photo-1473341304170-971178b7c4cc?auto=format&fit=crop&w=1000&q=85" alt="Renewable Energy">
+
 </div>
 </section>
 
+<!-- PROJECT GALLERY -->
 <section class="gallery" id="projects">
 <div class="container">
+
 <h2 class="section-title">Solar Solutions Gallery</h2>
-<p class="section-sub">Illustrative solar installation photos. These are sample images, not verified Urjavyapower customer projects.</p>
+
+<p class="section-sub">
+Illustrative solar installation photos. These are sample images, not verified Urjavyapower customer projects.
+</p>
+
 <div class="projects">
+
 <div class="project">
 <img src="https://images.unsplash.com/photo-1605980776566-0486c3ac7617?auto=format&fit=crop&w=900&q=85" alt="Sample rooftop solar">
 <p>Rooftop Solar – Sample</p>
 </div>
+
 <div class="project">
 <img src="https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=900&q=85" alt="Sample solar installation">
 <p>Solar Installation – Sample</p>
 </div>
+
 <div class="project">
 <img src="https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9?auto=format&fit=crop&w=900&q=85" alt="Sample solar farm">
 <p>Solar Farm – Sample</p>
 </div>
+
 <div class="project">
 <img src="https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=900&q=85" alt="Sample commercial solar">
 <p>Commercial Solar – Sample</p>
 </div>
+
 <div class="project">
 <img src="https://images.unsplash.com/photo-1592833159155-c62df1b65634?auto=format&fit=crop&w=900&q=85" alt="Sample home solar">
 <p>Residential Solar – Sample</p>
 </div>
+
 <div class="project">
 <img src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=900&q=85" alt="Sample solar service">
 <p>Solar Service – Sample</p>
 </div>
+
 </div>
-<p class="notice">Note: Replace sample photos with your own completed-project photos when available.</p>
+
+<p class="notice">
+Note: Replace sample photos with your own completed-project photos when available.
+</p>
+
 </div>
 </section>
 
+<!-- WHY CHOOSE US -->
 <section>
 <div class="container">
+
 <h2 class="section-title">Why Choose Us?</h2>
-<p class="section-sub">A greener tomorrow starts with the right solar solution.</p>
+
+<p class="section-sub">
+A greener tomorrow starts with the right solar solution.
+</p>
+
 <div class="why-grid">
-<div class="why"><b>Solar Expertise</b>Solutions for different energy needs</div>
-<div class="why"><b>Quality Focus</b>Quality-conscious products and service</div>
-<div class="why"><b>Professional Support</b>Guidance through your solar journey</div>
-<div class="why"><b>Customer Care</b>Support for your enquiries</div>
+
+<div class="why">
+<b>Solar Expertise</b>
+Solutions for different energy needs
+</div>
+
+<div class="why">
+<b>Quality Focus</b>
+Quality-conscious products and service
+</div>
+
+<div class="why">
+<b>Professional Support</b>
+Guidance through your solar journey
+</div>
+
+<div class="why">
+<b>Customer Care</b>
+Support for your enquiries
+</div>
+
 </div>
 </div>
 </section>
 
+<!-- ENQUIRY FORM -->
 <section class="enquiry" id="enquiry">
 <div class="container">
+
 <h2 class="section-title">Customer Enquiry Form</h2>
-<p class="section-sub">Fill in your details. WhatsApp will open with your enquiry message.</p>
+
+<p class="section-sub">
+Fill in your details. WhatsApp will open with your enquiry message.
+</p>
+
 <div class="form-wrap">
+
 <form id="enquiryForm">
+
 <input id="name" placeholder="Full Name *" required>
+
 <input id="mobile" type="tel" inputmode="numeric" pattern="[0-9]{10}" maxlength="10" placeholder="10-digit Mobile Number *" required>
+
 <input id="city" placeholder="City / District *" required>
+
 <select id="solarType" required>
 <option value="">Select Solar Type *</option>
 <option>On-Grid</option>
@@ -261,6 +665,7 @@ footer{background:#032c20;color:white;text-align:center;padding:20px;font-size:1
 <option>Hybrid</option>
 <option>Not Sure</option>
 </select>
+
 <select id="capacity">
 <option value="">Required Capacity</option>
 <option>1–3 kW</option>
@@ -269,45 +674,84 @@ footer{background:#032c20;color:white;text-align:center;padding:20px;font-size:1
 <option>10 kW or above</option>
 <option>Need guidance</option>
 </select>
+
 <textarea id="message" placeholder="Your Message (Optional)"></textarea>
+
 <button type="submit">Send Enquiry on WhatsApp</button>
+
 </form>
-<p class="form-note">Your enquiry will open in WhatsApp. It is not automatically saved to Google Sheets in this version.</p>
+
+<p class="form-note">
+Your enquiry will open in WhatsApp. It is not automatically saved to Google Sheets in this version.
+</p>
+
 </div>
 </div>
 </section>
 
+<!-- CONTACT -->
 <section class="contact" id="contact">
 <div class="container contact-grid">
+
 <div>
+
 <h2>Contact Us</h2>
+
 <p><strong>Urjavyapower Pvt. Ltd.</strong></p>
-<p>Pathak Katara, Jaunpur Bus Station, Aurihar, Saidpur, Ghazipur, Uttar Pradesh 233221, India</p>
-<p><a href="mailto:urjavyappl@outlook.com">urjavyappl@outlook.com</a></p>
-<p><a href="tel:+917052590477">+91 70525 90477</a></p>
-<a class="btn" href="https://wa.me/917052590477?text=Hello%2C%20I%20want%20solar%20solutions" target="_blank" rel="noopener">Chat With Us on WhatsApp</a>
+
+<p>
+Pathak Katara, Jaunpur Bus Station, Aurihar, Saidpur, Ghazipur, Uttar Pradesh 233221, India
+</p>
+
+<p>
+<a href="mailto:urjavyappl@outlook.com">urjavyappl@outlook.com</a>
+</p>
+
+<p>
+<a href="tel:+917052590477">+91 70525 90477</a>
+</p>
+
+<a class="btn" href="https://wa.me/917052590477?text=Hello%2C%20I%20want%20solar%20solutions" target="_blank" rel="noopener">
+Chat With Us on WhatsApp
+</a>
+
 </div>
+
 <div class="mapbox">
-<iframe title="Office Location Map" loading="lazy"
+
+<iframe
+title="Office Location Map"
+loading="lazy"
 src="https://www.google.com/maps?q=Pathak%20Katara%2C%20Jaunpur%20Bus%20Station%2C%20Aurihar%2C%20Saidpur%2C%20Ghazipur%2C%20Uttar%20Pradesh%20233221&output=embed">
 </iframe>
+
 </div>
+
 </div>
 </section>
 
 </main>
 
+<!-- FOOTER -->
 <footer>
 © <span id="year"></span> Urjavyapower Pvt. Ltd. All Rights Reserved.
-<br>Powering a Greener Tomorrow with Solar Energy.
+<br>
+Powering a Greener Tomorrow with Solar Energy.
 </footer>
 
-<a class="float-wa" href="https://wa.me/917052590477?text=Hello%2C%20I%20want%20solar%20solutions" target="_blank" rel="noopener">WhatsApp Us</a>
+<!-- WHATSAPP BUTTON -->
+<a class="float-wa"
+href="https://wa.me/917052590477?text=Hello%2C%20I%20want%20solar%20solutions"
+target="_blank"
+rel="noopener">
+WhatsApp Us
+</a>
 
 <script>
 document.getElementById("year").textContent = new Date().getFullYear();
 
 document.getElementById("enquiryForm").addEventListener("submit", function(e) {
+
   e.preventDefault();
 
   const name = document.getElementById("name").value.trim();
@@ -336,6 +780,7 @@ document.getElementById("enquiryForm").addEventListener("submit", function(e) {
     encodeURIComponent(enquiryMessage);
 
   window.open(whatsappURL, "_blank");
+
 });
 </script>
 
