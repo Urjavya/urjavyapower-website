@@ -4,7 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Urjavyapower Pvt. Ltd. provides On-Grid, Off-Grid, Hybrid and Commercial Solar Solutions.">
+<meta name="description" content="Urjavyapower Pvt. Ltd. provides On-Grid, Off-Grid, Hybrid and Commercial Solar Solutions across Purvanchal, Uttar Pradesh.">
 <title>Urjavyapower Pvt. Ltd. | Solar Energy Solutions</title>
 
 <style>
@@ -15,13 +15,9 @@
   --light:#f4faf5;
 }
 
-* {
-  box-sizing:border-box;
-}
+* { box-sizing:border-box; }
 
-html {
-  scroll-behavior:smooth;
-}
+html { scroll-behavior:smooth; }
 
 body {
   margin:0;
@@ -57,7 +53,6 @@ header {
   gap:20px;
 }
 
-/* LOGO ONLY - NO EXTRA COMPANY NAME */
 .brand {
   display:flex;
   align-items:center;
@@ -78,9 +73,7 @@ nav {
   font-weight:bold;
 }
 
-nav a:hover {
-  color:var(--green);
-}
+nav a:hover { color:var(--green); }
 
 .call {
   background:var(--green);
@@ -112,13 +105,9 @@ nav a:hover {
   margin:0 0 15px;
 }
 
-.hero h1 span {
-  color:var(--yellow);
-}
+.hero h1 span { color:var(--yellow); }
 
-.hero p {
-  font-size:18px;
-}
+.hero p { font-size:18px; }
 
 .btn {
   display:inline-block;
@@ -137,9 +126,7 @@ nav a:hover {
 }
 
 /* GENERAL SECTIONS */
-section {
-  padding:55px 0;
-}
+section { padding:55px 0; }
 
 .section-title {
   text-align:center;
@@ -202,14 +189,89 @@ section {
   font-size:30px;
 }
 
-.checklist li {
-  margin:8px 0;
+.checklist li { margin:8px 0; }
+
+/* VISION & MISSION */
+.vision-mission { background:var(--light); }
+
+.vm-grid {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:22px;
+  max-width:1100px;
+  margin:auto;
+}
+
+.vm-card {
+  background:white;
+  padding:30px;
+  border-radius:14px;
+  box-shadow:0 5px 18px #123a2b0d;
+  border-top:4px solid var(--green);
+}
+
+.vm-card h3 {
+  color:var(--dark);
+  font-size:25px;
+  margin:0 0 15px;
+}
+
+.vm-card p,.vm-card li {
+  color:#52675b;
+  line-height:1.8;
+}
+
+.vm-card ul { padding-left:20px; }
+
+.vm-card li { margin:8px 0; }
+
+/* OUR DIRECTORS */
+.directors { background:white; }
+
+.director-grid {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:25px;
+  max-width:850px;
+  margin:auto;
+}
+
+.director-card {
+  background:#f4faf5;
+  padding:35px 20px;
+  text-align:center;
+  border-radius:14px;
+  border-top:4px solid var(--green);
+  box-shadow:0 5px 18px #123a2b0d;
+}
+
+.director-icon {
+  width:85px;
+  height:85px;
+  margin:0 auto 15px;
+  background:#eaf6ec;
+  color:var(--green);
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:35px;
+}
+
+.director-card h3 {
+  color:var(--dark);
+  font-size:22px;
+  margin:10px 0 5px;
+}
+
+.director-card p {
+  color:var(--green);
+  font-weight:bold;
+  margin:0;
 }
 
 /* PROJECT GALLERY */
-.gallery {
-  background:var(--light);
-}
+.gallery { background:var(--light); }
 
 .projects {
   display:grid;
@@ -256,9 +318,7 @@ section {
 }
 
 /* ENQUIRY FORM */
-.enquiry {
-  background:#eaf6ec;
-}
+.enquiry { background:#eaf6ec; }
 
 .form-wrap {
   max-width:760px;
@@ -309,9 +369,7 @@ form button {
   color:white;
 }
 
-.contact h2 {
-  color:var(--yellow);
-}
+.contact h2 { color:var(--yellow); }
 
 .contact-grid {
   display:grid;
@@ -373,17 +431,9 @@ footer {
     padding:8px 0;
   }
 
-  .services {
-    grid-template-columns:repeat(2,1fr);
-  }
-
-  .projects {
-    grid-template-columns:repeat(2,1fr);
-  }
-
-  .why-grid {
-    grid-template-columns:repeat(2,1fr);
-  }
+  .services { grid-template-columns:repeat(2,1fr); }
+  .projects { grid-template-columns:repeat(2,1fr); }
+  .why-grid { grid-template-columns:repeat(2,1fr); }
 }
 
 /* MOBILE */
@@ -392,38 +442,28 @@ footer {
     grid-template-columns:1fr;
   }
 
-  .projects {
-    grid-template-columns:1fr 1fr;
-  }
-
-  .project img {
-    height:150px;
-  }
-
-  form {
+  .vm-grid,.director-grid {
     grid-template-columns:1fr;
   }
 
-  textarea,form button {
-    grid-column:auto;
-  }
+  .projects { grid-template-columns:1fr 1fr; }
 
-  .nav {
-    justify-content:center;
-  }
+  .project img { height:150px; }
+
+  form { grid-template-columns:1fr; }
+
+  textarea,form button { grid-column:auto; }
+
+  .nav { justify-content:center; }
 
   .brand img {
     width:150px;
     height:60px;
   }
 
-  nav {
-    justify-content:flex-start;
-  }
+  nav { justify-content:flex-start; }
 
-  .call {
-    margin-bottom:5px;
-  }
+  .call { margin-bottom:5px; }
 }
 </style>
 </head>
@@ -441,6 +481,8 @@ footer {
 <nav>
 <a href="#home">Home</a>
 <a href="#about">About Us</a>
+<a href="#vision-mission">Vision & Mission</a>
+<a href="#directors">Our Directors</a>
 <a href="#services">Services</a>
 <a href="#projects">Projects</a>
 <a href="#enquiry">Enquiry</a>
@@ -533,13 +575,14 @@ Solar solutions for homes, businesses and industries.
 <h2>About Urjavyapower</h2>
 
 <p>
-Urjavyapower Pvt. Ltd. is committed to providing reliable and affordable solar energy solutions for homes, businesses and industries. Our goal is to promote clean energy and a sustainable future.
+Urjavyapower Pvt. Ltd. is committed to providing reliable and affordable solar energy solutions for homes, businesses and industries in Purvanchal, Uttar Pradesh. Our goal is to promote clean energy and a sustainable future in the region.
 </p>
 
 <ul class="checklist">
 <li>Solar solutions for residential and commercial needs</li>
 <li>On-Grid, Off-Grid and Hybrid system options</li>
 <li>Installation and maintenance support</li>
+<li>Serving customers across Purvanchal, Uttar Pradesh</li>
 </ul>
 
 <a class="btn" href="#enquiry">Know More</a>
@@ -548,6 +591,74 @@ Urjavyapower Pvt. Ltd. is committed to providing reliable and affordable solar e
 
 <img src="https://images.unsplash.com/photo-1473341304170-971178b7c4cc?auto=format&fit=crop&w=1000&q=85" alt="Renewable Energy">
 
+</div>
+</section>
+
+<!-- VISION & MISSION -->
+<section class="vision-mission" id="vision-mission">
+<div class="container">
+
+<h2 class="section-title">Our Vision & Mission</h2>
+
+<p class="section-sub">
+Building a cleaner, greener and sustainable future for Purvanchal, Uttar Pradesh through solar energy.
+</p>
+
+<div class="vm-grid">
+
+<div class="vm-card">
+<h3>Our Vision</h3>
+
+<p>
+To make Purvanchal a cleaner and greener region by promoting affordable, reliable and sustainable solar energy solutions.
+</p>
+
+<p>
+Our vision is to make Purvanchal more energy-independent by bringing solar energy to homes, businesses and institutions across the region.
+</p>
+</div>
+
+<div class="vm-card">
+<h3>Our Mission</h3>
+
+<ul>
+<li>To provide affordable and reliable solar energy solutions across Purvanchal.</li>
+<li>To promote rooftop solar and renewable energy adoption in the region.</li>
+<li>To deliver quality products, professional installation and after-sales support.</li>
+<li>To help households, businesses and institutions reduce electricity costs.</li>
+<li>To contribute towards a cleaner, greener and sustainable Purvanchal.</li>
+</ul>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- OUR DIRECTORS -->
+<section class="directors" id="directors">
+<div class="container">
+
+<h2 class="section-title">Our Directors</h2>
+
+<p class="section-sub">
+Meet the leadership team of Urjavyapower Pvt. Ltd.
+</p>
+
+<div class="director-grid">
+
+<div class="director-card">
+<div class="director-icon">👩</div>
+<h3>Sarita Yadav</h3>
+<p>Managing Director</p>
+</div>
+
+<div class="director-card">
+<div class="director-icon">👨</div>
+<h3>Manjeet Rajan</h3>
+<p>Business Development Director</p>
+</div>
+
+</div>
 </div>
 </section>
 
@@ -737,6 +848,8 @@ src="https://www.google.com/maps?q=Pathak%20Katara%2C%20Jaunpur%20Bus%20Station%
 © <span id="year"></span> Urjavyapower Pvt. Ltd. All Rights Reserved.
 <br>
 Powering a Greener Tomorrow with Solar Energy.
+<br>
+Serving Purvanchal, Uttar Pradesh.
 </footer>
 
 <!-- WHATSAPP BUTTON -->
