@@ -4,562 +4,369 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+<meta name="description" content="Urjavyapower Pvt. Ltd. provides On-Grid, Off-Grid, Hybrid and Commercial Solar Solutions.">
 <title>Urjavyapower Pvt. Ltd. | Solar Energy Solutions</title>
 
-<meta name="description" content="Urjavyapower Pvt. Ltd. provides On Grid, Off Grid, Hybrid Solar Systems, Solar EPC and maintenance solutions.">
-<meta name="keywords" content="Urjavyapower, Solar Company, On Grid Solar, Off Grid Solar, Hybrid Solar, Solar EPC">
-
 <style>
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  scroll-behavior: smooth;
+:root {
+  --green:#087b35;
+  --dark:#064b2b;
+  --yellow:#ffc928;
+  --light:#f4faf5;
 }
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Arial,sans-serif;color:#173329;line-height:1.55}
+a{text-decoration:none;color:inherit}
+.container{width:min(1160px,92%);margin:auto}
 
-body {
-  font-family: Arial, sans-serif;
-  color: #263238;
-  line-height: 1.6;
+header{background:white;position:sticky;top:0;z-index:10;box-shadow:0 2px 12px #0001}
+.nav{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:bold;color:#123a2b;font-size:22px}
+.brand img{width:65px;height:60px;object-fit:contain}
+.brand small{display:block;font-size:12px;color:#527063}
+nav{display:flex;gap:18px;font-size:14px;font-weight:bold}
+nav a:hover{color:var(--green)}
+.call{background:var(--green);color:white;padding:11px 17px;border-radius:25px}
+
+.hero{
+ color:white;
+ background:linear-gradient(90deg,#062d23dd,#062d2355),
+ url('https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=2000&q=85') center/cover;
+ min-height:390px;display:flex;align-items:center
 }
+.hero-content{max-width:650px;padding:55px 0}
+.hero h1{font-size:clamp(36px,5vw,58px);line-height:1.05;margin:0 0 15px}
+.hero h1 span{color:var(--yellow)}
+.hero p{font-size:18px}
+.btn{display:inline-block;background:var(--yellow);color:#152b20;padding:12px 21px;border-radius:25px;font-weight:bold;margin:4px}
+.btn.outline{background:transparent;border:2px solid white;color:white}
 
-header {
-  background: white;
-  padding: 12px 6%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  box-shadow: 0 2px 10px rgba(0,0,0,.08);
-  position: sticky;
-  top: 0;
-  z-index: 100;
+section{padding:55px 0}
+.section-title{text-align:center;font-size:30px;color:var(--dark);margin:0 0 10px}
+.section-sub{text-align:center;color:#63776c;margin:0 auto 30px;max-width:700px}
+
+.services{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}
+.service,.project{background:white;border:1px solid #e1ebe3;border-radius:12px;overflow:hidden;box-shadow:0 5px 18px #123a2b0d}
+.service img{width:100%;height:155px;object-fit:cover}
+.service h3{text-align:center;font-size:17px;margin:12px 8px 16px}
+
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}
+.about-grid img{width:100%;height:330px;object-fit:cover;border-radius:16px}
+.about-grid h2{color:var(--dark);font-size:30px}
+.checklist li{margin:8px 0}
+
+.gallery{background:var(--light)}
+.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.project img{width:100%;height:220px;object-fit:cover}
+.project p{margin:0;padding:12px;font-weight:bold}
+.notice{text-align:center;font-size:13px;color:#63776c}
+
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.why{background:#f0f8f1;padding:22px;border-radius:12px;text-align:center}
+.why b{display:block;color:var(--dark);margin-bottom:6px}
+
+.enquiry{background:#eaf6ec}
+.form-wrap{max-width:760px;margin:auto;background:white;padding:28px;border-radius:16px}
+form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+input,select,textarea{width:100%;padding:13px;border:1px solid #ccd9cf;border-radius:7px;font:inherit}
+textarea{grid-column:1/-1;min-height:100px}
+form button{grid-column:1/-1;background:var(--green);color:white;padding:14px;border-radius:7px;font-weight:bold}
+.form-note{font-size:13px;color:#63776c}
+
+.contact{background:var(--dark);color:white}
+.contact h2{color:var(--yellow)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
+.mapbox{background:white;border-radius:12px;overflow:hidden}
+.mapbox iframe{width:100%;height:280px;border:0}
+
+footer{background:#032c20;color:white;text-align:center;padding:20px;font-size:14px}
+.float-wa{position:fixed;right:18px;bottom:18px;background:#16a34a;color:white;padding:14px 18px;border-radius:30px;font-weight:bold;z-index:20}
+
+@media(max-width:850px){
+ .nav{flex-wrap:wrap;padding:12px 0}
+ nav{order:3;width:100%;overflow:auto;padding:8px 0}
+ .services{grid-template-columns:repeat(2,1fr)}
+ .projects{grid-template-columns:repeat(2,1fr)}
+ .why-grid{grid-template-columns:repeat(2,1fr)}
 }
-
-.logo img {
-  max-width: 210px;
-  max-height: 75px;
-  object-fit: contain;
-}
-
-nav {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 18px;
-}
-
-nav a {
-  color: #185d35;
-  text-decoration: none;
-  font-weight: bold;
-}
-
-nav a:hover {
-  color: #e69b19;
-}
-
-.hero {
-  min-height: 520px;
-  padding: 90px 8%;
-  display: flex;
-  align-items: center;
-  color: white;
-  background:
-    linear-gradient(rgba(0,35,18,.75),rgba(0,35,18,.75)),
-    url("https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1800&q=85")
-    center/cover no-repeat;
-}
-
-.hero-content {
-  max-width: 750px;
-}
-
-.hero h1 {
-  font-size: 46px;
-  line-height: 1.2;
-  margin-bottom: 20px;
-}
-
-.hero p {
-  font-size: 19px;
-  margin-bottom: 28px;
-}
-
-.btn {
-  display: inline-block;
-  background: #f2a900;
-  color: #173c25;
-  padding: 13px 25px;
-  border-radius: 6px;
-  text-decoration: none;
-  font-weight: bold;
-  margin: 5px;
-  border: none;
-  cursor: pointer;
-}
-
-.green-btn {
-  background: #16833b;
-  color: white;
-}
-
-section {
-  padding: 65px 7%;
-}
-
-.section-title {
-  text-align: center;
-  color: #176b38;
-  font-size: 32px;
-  margin-bottom: 15px;
-}
-
-.section-intro {
-  text-align: center;
-  max-width: 750px;
-  margin: 0 auto 35px;
-  color: #606060;
-}
-
-.about {
-  max-width: 950px;
-  margin: auto;
-  text-align: center;
-  font-size: 17px;
-}
-
-.services {
-  background: #f3f8f4;
-}
-
-.service-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
-  gap: 22px;
-}
-
-.service-card {
-  background: white;
-  padding: 28px 22px;
-  border-radius: 10px;
-  box-shadow: 0 3px 14px rgba(0,0,0,.07);
-  border-bottom: 4px solid #16833b;
-  transition: transform .2s;
-}
-
-.service-card:hover {
-  transform: translateY(-5px);
-}
-
-.service-card h3 {
-  color: #176b38;
-  margin-bottom: 10px;
-  font-size: 21px;
-}
-
-.why-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit,minmax(210px,1fr));
-  gap: 20px;
-  margin-top: 30px;
-}
-
-.why-card {
-  padding: 22px;
-  background: #f3f8f4;
-  border-radius: 9px;
-  text-align: center;
-}
-
-.why-card h3 {
-  color: #176b38;
-  margin-bottom: 8px;
-}
-
-.enquiry-section {
-  background: #f1f8f3;
-}
-
-.form-box {
-  max-width: 680px;
-  margin: auto;
-  background: white;
-  padding: 32px;
-  border-radius: 14px;
-  box-shadow: 0 4px 18px rgba(0,0,0,.08);
-}
-
-.form-box label {
-  display: block;
-  font-weight: bold;
-  margin: 13px 0 5px;
-}
-
-.form-box input,
-.form-box select,
-.form-box textarea {
-  width: 100%;
-  padding: 13px;
-  border: 1px solid #ccc;
-  border-radius: 7px;
-  font-size: 15px;
-  font-family: Arial, sans-serif;
-}
-
-.form-box input:focus,
-.form-box select:focus,
-.form-box textarea:focus {
-  outline: 2px solid #16833b;
-}
-
-.form-box button {
-  width: 100%;
-  margin: 22px 0 0;
-  font-size: 17px;
-}
-
-.contact {
-  background: #173f29;
-  color: white;
-  text-align: center;
-}
-
-.contact .section-title {
-  color: white;
-}
-
-.contact p {
-  margin: 10px 0;
-  font-size: 17px;
-}
-
-.contact a {
-  color: #ffcf55;
-  text-decoration: none;
-}
-
-footer {
-  background: #102d1d;
-  color: white;
-  text-align: center;
-  padding: 20px;
-  font-size: 14px;
-}
-
-.whatsapp-float {
-  position: fixed;
-  right: 20px;
-  bottom: 20px;
-  z-index: 200;
-  background: #25D366;
-  color: white;
-  text-decoration: none;
-  font-weight: bold;
-  padding: 14px 19px;
-  border-radius: 40px;
-  box-shadow: 0 3px 12px rgba(0,0,0,.25);
-}
-
-@media(max-width:700px) {
-  header {
-    justify-content: center;
-    gap: 12px;
-  }
-
-  nav {
-    justify-content: center;
-    gap: 12px;
-  }
-
-  nav a {
-    font-size: 13px;
-  }
-
-  .hero {
-    min-height: 430px;
-    padding: 65px 7%;
-  }
-
-  .hero h1 {
-    font-size: 34px;
-  }
-
-  .hero p {
-    font-size: 16px;
-  }
-
-  .section-title {
-    font-size: 27px;
-  }
-
-  .form-box {
-    padding: 22px 17px;
-  }
+@media(max-width:600px){
+ .about-grid,.contact-grid{grid-template-columns:1fr}
+ .projects{grid-template-columns:1fr 1fr}
+ .project img{height:150px}
+ form{grid-template-columns:1fr}
+ textarea,form button{grid-column:auto}
 }
 </style>
 </head>
 
 <body>
 
-<!-- HEADER -->
 <header>
-  <a class="logo" href="#home">
-    <img src="urjavyapower-logo.png.png" alt="Urjavyapower Pvt. Ltd. Logo">
-  </a>
-
-  <nav>
-    <a href="#home">Home</a>
-    <a href="#about">About Us</a>
-    <a href="#services">Services</a>
-    <a href="#enquiry">Enquiry</a>
-    <a href="#contact">Contact</a>
-  </nav>
-</header>
-
-<!-- HOME -->
-<section class="hero" id="home">
-  <div class="hero-content">
-    <h1>Power Your Future With Solar Energy</h1>
-    <p>
-      Welcome to Urjavyapower Pvt. Ltd. We provide reliable solar energy
-      solutions for homes, businesses and industries.
-    </p>
-    <a class="btn" href="#services">Explore Our Services</a>
-    <a class="btn green-btn" href="#enquiry">Get a Solar Enquiry</a>
-  </div>
-</section>
-
-<!-- ABOUT -->
-<section id="about">
-  <h2 class="section-title">About Urjavyapower</h2>
-  <p class="section-intro">Your trusted partner for solar energy solutions.</p>
-
-  <div class="about">
-    <p>
-      <strong>Urjavyapower Pvt. Ltd.</strong> is committed to providing
-      practical and reliable solar energy solutions. We work towards
-      helping residential, commercial and industrial customers make
-      better use of clean and renewable energy.
-    </p>
-    <br>
-    <p>
-      Our services include solar system installation, On Grid, Off Grid,
-      Hybrid Solar Systems, Solar EPC and maintenance support.
-      Our goal is to support a cleaner and more energy-efficient future.
-    </p>
-  </div>
-</section>
-
-<!-- SERVICES -->
-<section class="services" id="services">
-  <h2 class="section-title">Our Solar Services</h2>
-  <p class="section-intro">Solar solutions for different energy requirements.</p>
-
-  <div class="service-grid">
-
-    <div class="service-card">
-      <h3>On Grid Solar System</h3>
-      <p>Grid-connected solar solutions for homes, offices and businesses.</p>
-    </div>
-
-    <div class="service-card">
-      <h3>Off Grid Solar System</h3>
-      <p>Solar solutions with battery storage for independent power backup.</p>
-    </div>
-
-    <div class="service-card">
-      <h3>Hybrid Solar System</h3>
-      <p>A combination of grid connectivity and battery backup.</p>
-    </div>
-
-    <div class="service-card">
-      <h3>Solar EPC</h3>
-      <p>Solar project engineering, procurement and installation services.</p>
-    </div>
-
-    <div class="service-card">
-      <h3>Residential Solar</h3>
-      <p>Solar energy solutions for houses and residential buildings.</p>
-    </div>
-
-    <div class="service-card">
-      <h3>Commercial & Industrial Solar</h3>
-      <p>Solar solutions for shops, offices, factories and industries.</p>
-    </div>
-
-    <div class="service-card">
-      <h3>Solar Maintenance</h3>
-      <p>Support and maintenance for solar systems.</p>
-    </div>
-
-    <div class="service-card">
-      <h3>Solar Consultation</h3>
-      <p>Guidance to help customers select suitable solar solutions.</p>
-    </div>
-
-  </div>
-</section>
-
-<!-- WHY CHOOSE US -->
-<section id="why-us">
-  <h2 class="section-title">Why Choose Us?</h2>
-  <p class="section-intro">We aim to make solar energy simple and accessible.</p>
-
-  <div class="why-grid">
-    <div class="why-card">
-      <h3>Customer Focus</h3>
-      <p>Solutions based on customer requirements.</p>
-    </div>
-
-    <div class="why-card">
-      <h3>Solar Expertise</h3>
-      <p>Focus on solar energy systems and project solutions.</p>
-    </div>
-
-    <div class="why-card">
-      <h3>Clean Energy</h3>
-      <p>Supporting the use of renewable energy.</p>
-    </div>
-
-    <div class="why-card">
-      <h3>Service Support</h3>
-      <p>Assistance for solar installation and maintenance needs.</p>
-    </div>
-  </div>
-</section>
-
-<!-- CUSTOMER ENQUIRY FORM -->
-<section class="enquiry-section" id="enquiry">
-  <h2 class="section-title">Customer Enquiry Form</h2>
-  <p class="section-intro">
-    Interested in solar energy? Share your requirements.
-    Our team will connect with you.
-  </p>
-
-  <div class="form-box">
-    <form id="solarEnquiryForm">
-
-      <label for="customerName">Full Name *</label>
-      <input type="text" id="customerName"
-        placeholder="Enter your full name" required>
-
-      <label for="customerMobile">Mobile Number *</label>
-      <input type="tel" id="customerMobile"
-        placeholder="Enter 10 digit mobile number"
-        inputmode="numeric" pattern="[0-9]{10}"
-        maxlength="10" required>
-
-      <label for="customerCity">City / State *</label>
-      <input type="text" id="customerCity"
-        placeholder="Enter your city and state" required>
-
-      <label for="solarType">Solar System Type *</label>
-      <select id="solarType" required>
-        <option value="">Select solar system</option>
-        <option>On Grid Solar</option>
-        <option>Off Grid Solar</option>
-        <option>Hybrid Solar</option>
-        <option>Not Sure - Need Guidance</option>
-      </select>
-
-      <label for="solarCapacity">Required Solar Capacity *</label>
-      <select id="solarCapacity" required>
-        <option value="">Select capacity</option>
-        <option>1 kW</option>
-        <option>2 kW</option>
-        <option>3 kW</option>
-        <option>5 kW</option>
-        <option>10 kW</option>
-        <option>Above 10 kW</option>
-        <option>Need Guidance</option>
-      </select>
-
-      <label for="customerMessage">Your Message</label>
-      <textarea id="customerMessage" rows="4"
-        placeholder="Tell us about your solar requirement"></textarea>
-
-      <button class="btn green-btn" type="submit">
-        Submit Enquiry on WhatsApp
-      </button>
-    </form>
-
-    <p style="text-align:center;font-size:13px;color:#666;margin-top:15px;">
-      WhatsApp will open with your enquiry details.
-      Please press Send in WhatsApp to submit.
-    </p>
-  </div>
-</section>
-
-<!-- CONTACT -->
-<section class="contact" id="contact">
-  <h2 class="section-title">Contact Us</h2>
-  <p><strong>Urjavyapower Pvt. Ltd.</strong></p>
-
-  <p>
-    Email:
-    <a href="mailto:urjavyappl@outlook.com">urjavyappl@outlook.com</a>
-  </p>
-
-  <p>
-    WhatsApp:
-    <a href="https://wa.me/917052590477" target="_blank" rel="noopener">
-      +91 70525 90477
-    </a>
-  </p>
-
-  <a class="btn" href="https://wa.me/917052590477?text=Hello%2C%20I%20want%20solar%20solutions"
-     target="_blank" rel="noopener">
-    Chat With Us on WhatsApp
-  </a>
-</section>
-
-<!-- FOOTER -->
-<footer>
-  <p>© <span id="currentYear"></span> Urjavyapower Pvt. Ltd. All Rights Reserved.</p>
-  <p>Powering a Greener Tomorrow with Solar Energy.</p>
-</footer>
-
-<!-- FLOATING WHATSAPP BUTTON -->
-<a class="whatsapp-float"
-   href="https://wa.me/917052590477?text=Hello%2C%20I%20want%20solar%20solutions"
-   target="_blank" rel="noopener">
-  WhatsApp Us
+<div class="container nav">
+<a class="brand" href="#home">
+<img src="urjavyapower-logo.png.png" alt="Urjavyapower Logo">
+<span>Urjavyapower Pvt. Ltd.<small>Powering a Greener Tomorrow</small></span>
 </a>
 
-<!-- FORM SCRIPT -->
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About Us</a>
+<a href="#services">Services</a>
+<a href="#projects">Projects</a>
+<a href="#enquiry">Enquiry</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<a class="call" href="tel:+917052590477">+91 70525 90477</a>
+</div>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+<div class="container hero-content">
+<h1>Power Your Future<br>With <span>Solar Energy</span></h1>
+<p>Clean Energy | Lower Electricity Bills | A Greener Planet</p>
+<a class="btn" href="#services">Explore Our Services</a>
+<a class="btn outline" href="#enquiry">Get a Free Enquiry</a>
+</div>
+</section>
+
+<section id="services">
+<div class="container">
+<h2 class="section-title">Our Solar Services</h2>
+<p class="section-sub">Solar solutions for homes, businesses and industries.</p>
+
+<div class="services">
+
+<div class="service">
+<img src="https://images.unsplash.com/photo-1605980776566-0486c3ac7617?auto=format&fit=crop&w=800&q=80" alt="On Grid Solar">
+<h3>On-Grid Solar System</h3>
+</div>
+
+<div class="service">
+<img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=800&q=80" alt="Off Grid Solar">
+<h3>Off-Grid Solar System</h3>
+</div>
+
+<div class="service">
+<img src="https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=800&q=80" alt="Hybrid Solar">
+<h3>Hybrid Solar System</h3>
+</div>
+
+<div class="service">
+<img src="https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9?auto=format&fit=crop&w=800&q=80" alt="Solar EPC">
+<h3>Solar EPC</h3>
+</div>
+
+<div class="service">
+<img src="https://images.unsplash.com/photo-1592833159155-c62df1b65634?auto=format&fit=crop&w=800&q=80" alt="Residential Solar">
+<h3>Residential Solar</h3>
+</div>
+
+<div class="service">
+<img src="https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=800&q=80" alt="Commercial Solar">
+<h3>Commercial & Industrial Solar</h3>
+</div>
+
+<div class="service">
+<img src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=800&q=80" alt="Solar Maintenance">
+<h3>Solar Maintenance</h3>
+</div>
+
+<div class="service">
+<img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=800&q=80" alt="Solar Consultation">
+<h3>Solar Consultation</h3>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="about">
+<div class="container about-grid">
+<div>
+<h2>About Urjavyapower</h2>
+<p>Urjavyapower Pvt. Ltd. is committed to providing reliable and affordable solar energy solutions for homes, businesses and industries. Our goal is to promote clean energy and a sustainable future.</p>
+
+<ul class="checklist">
+<li>Solar solutions for residential and commercial needs</li>
+<li>On-Grid, Off-Grid and Hybrid system options</li>
+<li>Installation and maintenance support</li>
+</ul>
+
+<a class="btn" href="#enquiry">Know More</a>
+</div>
+
+<img src="https://images.unsplash.com/photo-1473341304170-971178b7c4cc?auto=format&fit=crop&w=1000&q=85" alt="Renewable Energy">
+</div>
+</section>
+
+<section class="gallery" id="projects">
+<div class="container">
+<h2 class="section-title">Solar Solutions Gallery</h2>
+<p class="section-sub">Illustrative solar installation photos. These are sample images, not verified Urjavyapower customer projects.</p>
+
+<div class="projects">
+<div class="project">
+<img src="https://images.unsplash.com/photo-1605980776566-0486c3ac7617?auto=format&fit=crop&w=900&q=85" alt="Sample rooftop solar">
+<p>Rooftop Solar – Sample</p>
+</div>
+
+<div class="project">
+<img src="https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=900&q=85" alt="Sample solar installation">
+<p>Solar Installation – Sample</p>
+</div>
+
+<div class="project">
+<img src="https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9?auto=format&fit=crop&w=900&q=85" alt="Sample solar farm">
+<p>Solar Farm – Sample</p>
+</div>
+
+<div class="project">
+<img src="https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=900&q=85" alt="Sample commercial solar">
+<p>Commercial Solar – Sample</p>
+</div>
+
+<div class="project">
+<img src="https://images.unsplash.com/photo-1592833159155-c62df1b65634?auto=format&fit=crop&w=900&q=85" alt="Sample home solar">
+<p>Residential Solar – Sample</p>
+</div>
+
+<div class="project">
+<img src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=900&q=85" alt="Sample solar service">
+<p>Solar Service – Sample</p>
+</div>
+</div>
+
+<p class="notice">Note: Replace sample photos with your own completed-project photos when available.</p>
+</div>
+</section>
+
+<section>
+<div class="container">
+<h2 class="section-title">Why Choose Us?</h2>
+<p class="section-sub">A greener tomorrow starts with the right solar solution.</p>
+
+<div class="why-grid">
+<div class="why"><b>Solar Expertise</b>Solutions for different energy needs</div>
+<div class="why"><b>Quality Focus</b>Quality-conscious products and service</div>
+<div class="why"><b>Professional Support</b>Guidance through your solar journey</div>
+<div class="why"><b>Customer Care</b>Support for your enquiries</div>
+</div>
+</div>
+</section>
+
+<section class="enquiry" id="enquiry">
+<div class="container">
+<h2 class="section-title">Customer Enquiry Form</h2>
+<p class="section-sub">Fill in your details. WhatsApp will open with your enquiry message.</p>
+
+<div class="form-wrap">
+<form id="enquiryForm">
+
+<input id="name" placeholder="Full Name *" required>
+
+<input id="mobile" type="tel" inputmode="numeric" pattern="[0-9]{10}" maxlength="10" placeholder="10-digit Mobile Number *" required>
+
+<input id="city" placeholder="City / District *" required>
+
+<select id="solarType" required>
+<option value="">Select Solar Type *</option>
+<option>On-Grid</option>
+<option>Off-Grid</option>
+<option>Hybrid</option>
+<option>Not Sure</option>
+</select>
+
+<select id="capacity">
+<option value="">Required Capacity</option>
+<option>1–3 kW</option>
+<option>3–5 kW</option>
+<option>5–10 kW</option>
+<option>10 kW or above</option>
+<option>Need guidance</option>
+</select>
+
+<textarea id="message" placeholder="Your Message (Optional)"></textarea>
+
+<button type="submit">Send Enquiry on WhatsApp</button>
+
+</form>
+
+<p class="form-note">Your enquiry will open in WhatsApp. It is not automatically saved to Google Sheets in this version.</p>
+</div>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<div class="container contact-grid">
+
+<div>
+<h2>Contact Us</h2>
+<p><strong>Urjavyapower Pvt. Ltd.</strong></p>
+
+<p>Pathak Katara, Jaunpur Bus Station, Aurihar, Saidpur, Ghazipur, Uttar Pradesh 233221, India</p>
+
+<p><a href="mailto:urjavyappl@outlook.com">urjavyappl@outlook.com</a></p>
+
+<p><a href="tel:+917052590477">+91 70525 90477</a></p>
+
+<a class="btn" href="https://wa.me/917052590477?text=Hello%2C%20I%20want%20solar%20solutions" target="_blank" rel="noopener">Chat With Us on WhatsApp</a>
+</div>
+
+<div class="mapbox">
+<iframe title="Office Location Map" loading="lazy"
+src="https://www.google.com/maps?q=Pathak%20Katara%2C%20Jaunpur%20Bus%20Station%2C%20Aurihar%2C%20Saidpur%2C%20Ghazipur%2C%20Uttar%20Pradesh%20233221&output=embed">
+</iframe>
+</div>
+
+</div>
+</section>
+
+</main>
+
+<footer>
+© <span id="year"></span> Urjavyapower Pvt. Ltd. All Rights Reserved.
+<br>Powering a Greener Tomorrow with Solar Energy.
+</footer>
+
+<a class="float-wa" href="https://wa.me/917052590477?text=Hello%2C%20I%20want%20solar%20solutions" target="_blank" rel="noopener">WhatsApp Us</a>
+
 <script>
-document.getElementById("currentYear").textContent =
-  new Date().getFullYear();
+document.getElementById("year").textContent = new Date().getFullYear();
 
-document.getElementById("solarEnquiryForm").addEventListener(
-  "submit",
-  function(event) {
-    event.preventDefault();
+document.getElementById("enquiryForm").addEventListener("submit", function(e) {
+  e.preventDefault();
 
-    const name = document.getElementById("customerName").value.trim();
-    const mobile = document.getElementById("customerMobile").value.trim();
-    const city = document.getElementById("customerCity").value.trim();
-    const type = document.getElementById("solarType").value;
-    const capacity = document.getElementById("solarCapacity").value;
-    const message = document.getElementById("customerMessage").value.trim();
+  const name = document.getElementById("name").value.trim();
+  const mobile = document.getElementById("mobile").value.trim();
+  const city = document.getElementById("city").value.trim();
+  const solarType = document.getElementById("solarType").value;
+  const capacity = document.getElementById("capacity").value || "Not specified";
+  const message = document.getElementById("message").value.trim() || "No additional message";
 
-    const enquiryMessage =
-      "New Solar Enquiry - Urjavyapower Pvt. Ltd.\n\n" +
-      "Name: " + name + "\n" +
-      "Mobile: " + mobile + "\n" +
-      "City/State: " + city + "\n" +
-      "Solar Type: " + type + "\n" +
-      "Capacity: " + capacity + "\n" +
-      "Message: " + (message || "Not provided");
-
-    const whatsappURL =
-      "https://wa.me/917052590477?text=" +
-      encodeURIComponent(enquiryMessage);
-
-    window.location.href = whatsappURL;
+  if (!/^[0-9]{10}$/.test(mobile)) {
+    alert("Please enter a valid 10-digit mobile number.");
+    return;
   }
-);
+
+  const enquiryMessage =
+    "New Solar Enquiry\n" +
+    "Name: " + name + "\n" +
+    "Mobile: " + mobile + "\n" +
+    "City: " + city + "\n" +
+    "Solar Type: " + solarType + "\n" +
+    "Capacity: " + capacity + "\n" +
+    "Message: " + message;
+
+  const whatsappURL =
+    "https://wa.me/917052590477?text=" +
+    encodeURIComponent(enquiryMessage);
+
+  window.open(whatsappURL, "_blank");
+});
 </script>
 
 </body>
